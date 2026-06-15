@@ -1,0 +1,173 @@
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+    gap: 12px;
+}
+
+.spinner {
+    width: 36px;
+    height: 36px;
+    border: 3px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.empty-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.empty-state h3 {
+    font-size: 1.125rem;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+/* Table */
+.table-container {
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.produto-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.produto-table thead {
+    background: var(--bg);
+    border-bottom: 2px solid var(--border);
+}
+
+.produto-table th {
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+.produto-table tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background 0.1s;
+}
+
+.produto-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.produto-table tbody tr:hover {
+    background: var(--primary-light);
+}
+
+.produto-table td {
+    padding: 12px 16px;
+    vertical-align: middle;
+}
+
+.id-cell {
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 600;
+    width: 60px;
+}
+
+.produto-nome {
+    font-weight: 500;
+    color: var(--text);
+}
+
+.produto-descricao {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+    max-width: 280px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    background: var(--primary-light);
+    color: var(--primary);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.no-data {
+    color: var(--border);
+}
+
+.price-cell {
+    font-weight: 600;
+    color: var(--success);
+}
+
+.estoque-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.estoque-badge.low-stock {
+    background: #fef9c3;
+    color: #713f12;
+}
+
+.estoque-badge.out-of-stock {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.date-cell {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.actions-cell {
+    display: flex;
+    gap: 6px;
+    width: 100px;
+}
+
+.table-footer {
+    padding: 10px 16px;
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: right;
+}
